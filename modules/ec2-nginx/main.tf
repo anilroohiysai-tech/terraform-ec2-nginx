@@ -33,7 +33,7 @@ resource "aws_instance" "nginx_server" {
   user_data = file("${path.module}/userdata.sh")
 
   tags = {
-    Name = "nginx-server"
+    Name        = "nginx-server"
     Environment = "dev"
   }
 }
