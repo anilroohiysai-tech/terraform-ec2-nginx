@@ -1,0 +1,16 @@
+[200~# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+.terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
